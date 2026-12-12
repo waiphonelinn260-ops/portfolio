@@ -1,0 +1,16 @@
+body {
+    background: #0d387d;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+    padding: 30px;
+}
+
+h1, h2 {
+    color: #FFD700;
+}
+
+p {
+    color: white;
+    font-size: 18px;
+}
